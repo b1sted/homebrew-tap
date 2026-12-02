@@ -1,8 +1,8 @@
 class Latbench < Formula
   desc "CPU, cache, TLB, DRAM, and OS latency microbenchmarks"
   homepage "https://github.com/b1sted/latbench"
-  url "https://github.com/b1sted/latbench/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "1ab46d6e8fe1175cd6d314aa8aef6698c828555ac176f2d645552b06ab3ef942"
+  url "https://github.com/b1sted/latbench/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "eaf34465b909ee6d45652a2f6f72267476f0c6f088730a187b071d5b31d291e5"
   license "GPL-3.0"
 
   def install
